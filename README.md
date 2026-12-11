@@ -14,6 +14,7 @@
 | Streamlit | http://localhost:8501 | Exibir histórico e previsão de quatro horas |
 
 ## Arquitetura e escopo
+```mermaid
 flowchart LR
     H[Linux host] --> N[Node Exporter]
     N --> P[Prometheus]
