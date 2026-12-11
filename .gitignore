@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.env
+*.log
+logging-info/
+data/
+artifacts/
+mlruns/
+mlartifacts/
+mlflow.db*
+*.pkl
+.streamlit/secrets.toml

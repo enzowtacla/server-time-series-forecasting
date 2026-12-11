@@ -1,0 +1,9 @@
+pandas>=2.2,<3
+numpy>=1.26,<3
+influxdb-client>=1.40,<2
+python-dotenv>=1,<2
+statsmodels>=0.14,<0.15
+streamlit>=1.40,<2
+plotly>=5,<7
+mlflow==3.1.1
+pytest>=8,<10
